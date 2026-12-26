@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuickScan by Affan Ahmed</title>
+  <meta name="description" content="An Android QR and barcode scanner that shows where a link really goes before you open it.">
+  <meta property="og:title" content="QuickScan by Affan Ahmed">
+  <meta property="og:description" content="An Android QR and barcode scanner that shows where a link really goes before you open it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranaaffanahmed.github.io/quickscan.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="home" href="/">Affan Ahmed</a>
+    <nav aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <article class="case b3">
+      <header class="wrap case-head">
+        <h1>QuickScan</h1>
+        <p class="lead">An Android QR and barcode scanner that shows where a link really goes before you open it.</p>
+      </header>
+      <div class="wrap gallery" tabindex="0" role="region" aria-label="Screenshots">
+        <figure><img src="/images/quickscan-scan.webp" width="600" height="1342" alt="Camera view with a scanning frame"><figcaption>Point the camera at any code</figcaption></figure>
+        <figure><img src="/images/quickscan-link.webp" width="600" height="1342" alt="A warning that a link looks suspicious, with the reasons"><figcaption>Reasons to be careful, before you tap</figcaption></figure>
+        <figure><img src="/images/quickscan-create.webp" width="600" height="1342" alt="A new QR code marked as tested" loading="lazy"><figcaption>New codes are tested by reading them back</figcaption></figure>
+        <figure><img src="/images/quickscan-history.webp" width="600" height="1342" alt="History list with search and filters" loading="lazy"><figcaption>Search and filter past codes</figcaption></figure>
+      </div>
+      <div class="wrap case-body">
+        <section>
+          <h2>What it does</h2>
+          <ul>
+            <li>Reads codes from the camera, from a saved picture, or many in a row in batch mode.</li>
+            <li>Offers the next step: join the Wi-Fi, add the contact, open the map or add the event.</li>
+            <li>Creates codes for links, Wi-Fi, contacts and more, with a colour and caption.</li>
+            <li>Keeps a searchable history with favourites and notes, and exports it as a CSV file.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How the link check works</h2>
+          <ul>
+            <li>It looks for tricks such as <em>paypa1.com</em>, a real brand name hidden inside another address, look-alike letters, short links and pages without encryption.</li>
+            <li>It runs entirely on the phone, so the link is not sent anywhere to be checked.</li>
+            <li>It lists what it found. It can spot warning signs, but it can’t promise that a site is safe.</li>
+            <li>Unit tests cover the link check, the code formats and the CSV export.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Built with</h2>
+          <p>Java, Android Studio, CameraX, Google ML Kit, ZXing and Room</p>
+        </section>
+        <p class="next">Next project: <a href="/online-quiz-system.html">Online Quiz System</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have an internship or a project in mind?</h2>
+      <p>Send me a message on LinkedIn and tell me a little about it.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/r-affanahmed/">Message me on LinkedIn</a>
+        <a href="https://github.com/ranaaffanahmed">See my GitHub</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

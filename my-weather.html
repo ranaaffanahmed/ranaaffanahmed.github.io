@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Weather by Affan Ahmed</title>
+  <meta name="description" content="An Android weather app that explains the forecast in plain words and helps you plan the day around it.">
+  <meta property="og:title" content="My Weather by Affan Ahmed">
+  <meta property="og:description" content="An Android weather app that explains the forecast in plain words and helps you plan the day around it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranaaffanahmed.github.io/my-weather.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="home" href="/">Affan Ahmed</a>
+    <nav aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <article class="case b2">
+      <header class="wrap case-head">
+        <h1>My Weather</h1>
+        <p class="lead">An Android weather app that explains the forecast in plain words and helps you plan the day around it.</p>
+      </header>
+      <div class="wrap gallery" tabindex="0" role="region" aria-label="Screenshots">
+        <figure><img src="/images/weather-clear.webp" width="600" height="1200" alt="Clear sky and 17 degrees in Los Angeles, with a one-sentence summary"><figcaption>The day in one or two sentences</figcaption></figure>
+        <figure><img src="/images/weather-plan.webp" width="600" height="1200" alt="Hourly forecast and the best time to go for a run"><figcaption>The best hours to go out</figcaption></figure>
+        <figure><img src="/images/weather-map.webp" width="600" height="1200" alt="Rain layer over a map of the eastern United States" loading="lazy"><figcaption>Rain, cloud, temperature and wind map</figcaption></figure>
+        <figure><img src="/images/weather-cities.webp" width="600" height="1200" alt="Cape Town, New York and Lahore compared" loading="lazy"><figcaption>Saved cities side by side</figcaption></figure>
+        <figure><img src="/images/weather-rain.webp" width="600" height="1200" alt="Moderate rain in Islamabad with a rain warning" loading="lazy"><figcaption>A sky that matches the weather</figcaption></figure>
+      </div>
+      <div class="wrap case-body">
+        <section>
+          <h2>What it does</h2>
+          <ul>
+            <li>Shows the next 24 hours and up to 10 days, and compares today with the same day last year.</li>
+            <li>Scores the coming hours for running, cycling, cricket, a picnic or drying laundry.</li>
+            <li>Shows air quality with simple advice.</li>
+            <li>Reads the summary aloud in English.</li>
+            <li>Has a home screen widget, weather warnings and an optional daily briefing.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How it works</h2>
+          <ul>
+            <li>It combines two weather services: OpenWeather for current conditions and air quality, and Open-Meteo for forecasts and past weather.</li>
+            <li>The last weather it loaded is kept on the phone, so saved cities still open offline.</li>
+            <li>Background work refreshes the widget and warnings.</li>
+            <li>Unit tests cover the forecast logic, the moving sky, the map calculations and bad replies from the services.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Built with</h2>
+          <p>Java, Android Studio, Retrofit, WorkManager, OpenWeather, Open-Meteo and OpenStreetMap</p>
+        </section>
+        <p class="next">Next project: <a href="/quickscan.html">QuickScan</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have an internship or a project in mind?</h2>
+      <p>Send me a message on LinkedIn and tell me a little about it.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/r-affanahmed/">Message me on LinkedIn</a>
+        <a href="https://github.com/ranaaffanahmed">See my GitHub</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

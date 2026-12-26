@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Quiz System by Affan Ahmed</title>
+  <meta name="description" content="A web app where teachers write timed quizzes, students take them, and scores are worked out automatically.">
+  <meta property="og:title" content="Online Quiz System by Affan Ahmed">
+  <meta property="og:description" content="A web app where teachers write timed quizzes, students take them, and scores are worked out automatically.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranaaffanahmed.github.io/online-quiz-system.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="home" href="/">Affan Ahmed</a>
+    <nav aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <article class="case b1">
+      <header class="wrap case-head">
+        <h1>Online Quiz System</h1>
+        <p class="lead">A web app where teachers write timed quizzes, students take them, and scores are worked out automatically.</p>
+      </header>
+      <div class="wrap"><div class="quiz" id="quiz">
+          <h2>Try a short quiz</h2>
+          <p id="quiz-intro">Three questions, 60 seconds. Your answers stay in your browser.</p>
+          <button class="button" type="button" id="quiz-start">Start quiz</button>
+          <noscript><p>Turn on JavaScript to take the quiz.</p></noscript>
+          <form id="quiz-form" hidden></form>
+          <p id="quiz-result" role="status" tabindex="-1"></p>
+        </div></div>
+      <div class="wrap case-body">
+        <section>
+          <h2>What each person can do</h2>
+          <ul>
+            <li><strong>Students</strong> pick a quiz, answer against a timer, and see their past results.</li>
+            <li><strong>Teachers</strong> write multiple-choice quizzes, set a limit from 1 to 120 minutes, and see how each student scored.</li>
+            <li><strong>Admins</strong> manage the user accounts.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How it works</h2>
+          <ul>
+            <li>The server marks every quiz. Correct answers are removed before the questions reach the browser.</li>
+            <li>Passwords are stored as hashes, and nobody can sign themselves up as an admin.</li>
+            <li>Every page checks the user’s role before it opens.</li>
+            <li>An API covers users, quizzes and submissions, with search, filters and a summary of attempts and average scores.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Built with</h2>
+          <p>Python, FastAPI, MySQL, Jinja2 templates, HTML, CSS and JavaScript</p>
+        </section>
+        <p class="next">Next project: <a href="/my-weather.html">My Weather</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have an internship or a project in mind?</h2>
+      <p>Send me a message on LinkedIn and tell me a little about it.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/r-affanahmed/">Message me on LinkedIn</a>
+        <a href="https://github.com/ranaaffanahmed">See my GitHub</a>
+      </p>
+    </div>
+  </footer>
+  <script src="/quiz.js"></script>
+</body>
+</html>

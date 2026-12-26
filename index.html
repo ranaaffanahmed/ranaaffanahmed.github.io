@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affan Ahmed, software engineering student</title>
+  <meta name="description" content="Affan Ahmed studies software engineering at The University of Lahore and builds Android apps and web systems.">
+  <meta property="og:title" content="Affan Ahmed, software engineering student">
+  <meta property="og:description" content="Affan Ahmed studies software engineering at The University of Lahore and builds Android apps and web systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranaaffanahmed.github.io/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="home" href="/">Affan Ahmed</a>
+    <nav aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero wrap">
+      <h1>I’m Affan Ahmed. I build Android apps and web systems.</h1>
+      <p class="lead">I study software engineering at The University of Lahore. The line below is my degree, and each branch is a project. Pick one to read about it.</p>
+
+      <svg class="graph graph-wide" viewBox="0 0 1200 330" role="group" aria-label="My degree as a commit graph">
+        <path class="line main" pathLength="1" d="M20 220H1030"/>
+        <path class="future" d="M1030 220H1180"/>
+        <path class="line b1" pathLength="1" d="M90 220C150 220 140 110 200 110H320C380 110 370 220 430 220"/>
+        <path class="line b2" pathLength="1" d="M370 220C420 220 410 290 460 290H620C670 290 660 220 710 220"/>
+        <path class="line b3" pathLength="1" d="M620 220C680 220 670 80 730 80H870C930 80 920 220 980 220"/>
+        <g class="commits">
+          <circle cx="20" cy="220" r="11"/><circle cx="90" cy="220" r="8"/><circle cx="370" cy="220" r="8"/><circle cx="430" cy="220" r="8"/>
+          <circle cx="620" cy="220" r="8"/><circle cx="710" cy="220" r="8"/><circle cx="980" cy="220" r="8"/><circle cx="1040" cy="220" r="11"/><circle class="next" cx="1180" cy="220" r="11"/>
+          <text x="9" y="258">Started my degree</text>
+          <text x="1040" y="258" text-anchor="middle">Today</text>
+          <text x="1191" y="190" text-anchor="end">Graduating 2027</text>
+        </g>
+        <a href="#quiz-system" class="b1"><rect x="150" y="48" width="220" height="84"/><circle cx="260" cy="110" r="13"/><text x="260" y="80" text-anchor="middle">Online Quiz System</text></a>
+        <a href="#my-weather" class="b2"><rect x="460" y="240" width="160" height="74"/><circle cx="540" cy="290" r="13"/><text x="540" y="264" text-anchor="middle">My Weather</text></a>
+        <a href="#quickscan" class="b3"><rect x="700" y="18" width="200" height="84"/><circle cx="800" cy="80" r="13"/><text x="800" y="50" text-anchor="middle">QuickScan</text></a>
+      </svg>
+
+      <svg class="graph graph-tall" viewBox="0 0 340 510" role="group" aria-label="My degree as a commit graph">
+        <path class="line main" pathLength="1" d="M20 20V420"/>
+        <path class="future" d="M20 420V490"/>
+        <path class="line b1" pathLength="1" d="M20 50C20 80 80 70 80 100C80 130 20 120 20 150"/>
+        <path class="line b2" pathLength="1" d="M20 160C20 190 80 180 80 210C80 240 20 230 20 260"/>
+        <path class="line b3" pathLength="1" d="M20 270C20 300 80 290 80 320C80 350 20 340 20 370"/>
+        <g class="commits">
+          <circle cx="20" cy="20" r="9"/><circle cx="20" cy="155" r="6"/><circle cx="20" cy="265" r="6"/><circle cx="20" cy="372" r="6"/><circle cx="20" cy="420" r="9"/><circle class="next" cx="20" cy="490" r="9"/>
+          <text x="42" y="26">Started my degree</text><text x="42" y="426">Today</text><text x="42" y="496">Graduating 2027</text>
+        </g>
+        <a href="#quiz-system" class="b1"><rect x="60" y="78" width="270" height="44"/><circle cx="80" cy="100" r="11"/><text x="104" y="106">Online Quiz System</text></a>
+        <a href="#my-weather" class="b2"><rect x="60" y="188" width="270" height="44"/><circle cx="80" cy="210" r="11"/><text x="104" y="216">My Weather</text></a>
+        <a href="#quickscan" class="b3"><rect x="60" y="298" width="270" height="44"/><circle cx="80" cy="320" r="11"/><text x="104" y="326">QuickScan</text></a>
+      </svg>
+    </section>
+
+    <section class="wrap section" id="projects">
+      <h2>Projects</h2>
+
+      <article class="project b1" id="quiz-system">
+        <div class="text">
+          <h3>Online Quiz System</h3>
+          <p>A web app where teachers write timed quizzes, students take them, and scores are worked out automatically.</p>
+          <p>Admins, teachers and students each see their own pages. The correct answers are never sent to the student’s browser.</p>
+          <p class="built">Built with Python, FastAPI, MySQL, HTML, CSS and JavaScript</p>
+          <p><a href="/online-quiz-system.html">Read about Online Quiz System</a></p>
+        </div>
+        <div class="quiz" id="quiz">
+          <h4>Try a short quiz</h4>
+          <p id="quiz-intro">Three questions, 60 seconds. Your answers stay in your browser.</p>
+          <button class="button" type="button" id="quiz-start">Start quiz</button>
+          <noscript><p>Turn on JavaScript to take the quiz.</p></noscript>
+          <form id="quiz-form" hidden></form>
+          <p id="quiz-result" role="status" tabindex="-1"></p>
+        </div>
+      </article>
+
+      <article class="project b2" id="my-weather">
+        <div class="text">
+          <h3>My Weather</h3>
+          <p>An Android app that explains the forecast in plain words and tells you the best hours to run, play cricket or dry laundry.</p>
+          <p>Rain, clouds and sun move behind the forecast to match the weather outside, and saved cities still open when you’re offline.</p>
+          <p class="built">Built with Java, Android Studio, OpenWeather and Open-Meteo</p>
+          <p><a href="/my-weather.html">Read about My Weather</a></p>
+        </div>
+        <div class="phones">
+          <img src="/images/weather-clear.webp" width="600" height="1200" alt="My Weather showing a clear sky and 17 degrees in Los Angeles" loading="lazy">
+          <img src="/images/weather-rain.webp" width="600" height="1200" alt="My Weather showing moderate rain in Islamabad with an umbrella warning" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project b3" id="quickscan">
+        <div class="text">
+          <h3>QuickScan</h3>
+          <p>An Android QR and barcode scanner that shows where a link really goes before you open it.</p>
+          <p>It warns about copied brand names, look-alike letters and unencrypted pages. The check runs on the phone, with no account and no ads.</p>
+          <p class="built">Built with Java, Android Studio, CameraX, ML Kit and Room</p>
+          <p><a href="/quickscan.html">Read about QuickScan</a></p>
+        </div>
+        <div class="phones">
+          <img src="/images/quickscan-link.webp" width="600" height="1342" alt="QuickScan warning that a scanned link looks suspicious" loading="lazy">
+          <img src="/images/quickscan-create.webp" width="600" height="1342" alt="QuickScan after creating a QR code and testing that it scans" loading="lazy">
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section" id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Web pages</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt>Servers and APIs</dt><dd>Python, FastAPI, Laravel</dd></div>
+        <div><dt>Android apps</dt><dd>Java</dd></div>
+        <div><dt>Tools</dt><dd>VS Code, Android Studio, Google Antigravity</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap section" id="about">
+      <h2>About me</h2>
+      <div class="story">
+        <p>I’m a software engineering student at The University of Lahore, graduating in 2027.</p>
+        <p>I work on both sides of an app: the screens people touch, and the servers and databases behind them. My projects so far are two Android apps and a web system with three kinds of users.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have an internship or a project in mind?</h2>
+      <p>Send me a message on LinkedIn and tell me a little about it.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/r-affanahmed/">Message me on LinkedIn</a>
+        <a href="https://github.com/ranaaffanahmed">See my GitHub</a>
+      </p>
+    </div>
+  </footer>
+  <script src="/quiz.js"></script>
+</body>
+</html>
