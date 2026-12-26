@@ -54,9 +54,9 @@
         <section>
           <h2>How it works</h2>
           <ul>
-            <li>The server marks every quiz. Correct answers are removed before the questions reach the browser.</li>
-            <li>Passwords are stored as hashes, and nobody can sign themselves up as an admin.</li>
-            <li>Every page checks the user’s role before it opens.</li>
+            <li>The server marks every quiz, and the quiz page is sent without the correct answers.</li>
+            <li>Passwords are stored as hashes, and the sign-up page only creates student and teacher accounts.</li>
+            <li>Dashboards, quizzes and account pages check who is logged in before they open.</li>
             <li>An API covers users, quizzes and submissions, with search, filters and a summary of attempts and average scores.</li>
           </ul>
         </section>
