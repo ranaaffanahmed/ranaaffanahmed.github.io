@@ -3,7 +3,7 @@
 My personal website, written in plain HTML, CSS and JavaScript with no build step.
 
 - `index.html`: home page
-- `quickscan.html`, `my-weather.html`, `online-quiz-system.html`: project pages
+- `fireshield.html`, `fire-and-smoke-detection.html`, `quickscan.html`, `my-weather.html`, `online-quiz-system.html`: project pages
 - `style.css`: all styles (colours are at the top)
 - `quiz.js`: the small demo quiz
 

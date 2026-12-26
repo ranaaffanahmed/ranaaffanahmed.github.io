@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Based Fire and Smoke Detection by Affan Ahmed</title>
+  <meta name="description" content="An Android app that finds fire and smoke with the phone’s camera, warns people and shows how to leave safely.">
+  <meta property="og:title" content="AI Based Fire and Smoke Detection by Affan Ahmed">
+  <meta property="og:description" content="An Android app that finds fire and smoke with the phone’s camera, warns people and shows how to leave safely.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranaaffanahmed.github.io/fire-and-smoke-detection.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="home" href="/">Affan Ahmed</a>
+    <nav aria-label="Main">
+      <a href="/#projects">Projects</a>
+      <a href="/#skills">Skills</a>
+      <a href="/#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <article class="case b4">
+      <header class="wrap case-head">
+        <h1>AI Based Fire and Smoke Detection</h1>
+        <p class="lead">An Android app that finds fire and smoke with the phone’s camera, warns people and shows how to leave safely.</p>
+      </header>
+      <div class="wrap gallery gallery-3" tabindex="0" role="region" aria-label="Screenshots">
+        <figure><img src="/images/fire-app-home.webp" width="600" height="1339" alt="The home screen with the camera view and a low fire risk score of 0 out of 100"><figcaption>The camera view and the risk score</figcaption></figure>
+        <figure><img src="/images/fire-app-detected.webp" width="600" height="1339" alt="A red box around a drawn flame, marked Fire 84%, with a risk score of 64 out of 100"><figcaption>Checking a drawn test picture</figcaption></figure>
+        <figure><img src="/images/fire-app-evacuation.webp" width="600" height="1339" alt="A list of seven evacuation steps"><figcaption>What to do when there is a fire</figcaption></figure>
+      </div>
+      <div class="wrap case-body">
+        <section>
+          <h2>What it does</h2>
+          <ul>
+            <li>Watches a room through the camera of a mounted phone, or checks one photo you choose.</li>
+            <li>Gives a fire risk score from 0 to 100 and shows the reasons for it.</li>
+            <li>Warns with a siren, a notification and a spoken message in English or Urdu.</li>
+            <li>Shows evacuation steps and a button to call 1122, the emergency number.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>How it detects fire</h2>
+          <ul>
+            <li>A YOLO model runs on the phone with ONNX Runtime, so detection still works offline.</li>
+            <li>One frame isn’t enough to raise the alarm. The camera must see fire or smoke in three frames within eight seconds.</li>
+            <li>Checking a single photo shows the result but never starts the alarm.</li>
+            <li>It’s a student project, not a replacement for approved fire alarms.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Built with</h2>
+          <p>Java, Android Studio, CameraX, ONNX Runtime, YOLO and Firebase</p>
+        </section>
+        <p class="next">Next project: <a href="/fireshield.html">FireShield</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have an internship or a project in mind?</h2>
+      <p>Send me a message on LinkedIn and tell me a little about it.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/r-affanahmed/">Message me on LinkedIn</a>
+        <a href="https://github.com/ranaaffanahmed">See my GitHub</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
