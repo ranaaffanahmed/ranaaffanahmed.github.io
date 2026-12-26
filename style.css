@@ -120,7 +120,7 @@ h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); font-weight: 800; letter-spacing: 
 .system img { width: 100%; }
 .case .system img { max-width: 1000px; }
 
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2rem 3rem; margin: 2rem 0 0; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 2rem 3rem; margin: 2rem 0 0; }
 dt { font-weight: 700; }
 dd { margin: 0; }
 .story { font-size: 1.25rem; max-width: 60ch; margin-top: 1.5rem; }
