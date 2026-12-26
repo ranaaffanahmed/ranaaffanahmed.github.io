@@ -115,14 +115,10 @@ h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); font-weight: 800; letter-spacing: 
 .box::after { content: ""; left: 35%; top: 29.1%; width: 32.75%; height: 14.8%; border: 4px solid #ff2a1a; animation: box .9s ease-in-out infinite alternate; }
 @keyframes box { from { opacity: .2; transform: scale(1.1); } }
 
-/* FireShield diagram */
-.system { display: block; width: 100%; max-width: 560px; height: auto; justify-self: end; }
-.case .system { justify-self: start; }
-.system rect { fill: var(--panel); stroke: var(--c); stroke-width: 3; }
-.system text { font-size: 23px; fill: var(--ink); text-anchor: middle; }
-.system .name { font-weight: 700; }
-.system path { fill: none; stroke: var(--c); stroke-width: 4; }
-.system marker path { fill: var(--c); stroke: none; }
+/* FireShield animation */
+.system { display: block; }
+.system img { width: 100%; }
+.case .system img { max-width: 1000px; }
 
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2rem 3rem; margin: 2rem 0 0; }
 dt { font-weight: 700; }
@@ -178,7 +174,7 @@ footer .button:hover { text-decoration: underline; }
   .graph text { font-size: 18px; }
   .project, .case-body section { grid-template-columns: minmax(0, 1fr); }
   .project { padding-left: 1.25rem; }
-  .system { justify-self: start; }
+  .system img, .case .system img { max-width: 520px; }
   .phones { justify-self: start; gap: 1rem; }
   .phones img, .gallery img { border-radius: 12px; }
 }
