@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -34,46 +34,71 @@
       <p class="lead">I study software engineering at The University of Lahore. The line below is my degree, and each branch is a project. Pick one to read about it.</p>
 
       <svg class="graph graph-wide" viewBox="0 0 1200 345" role="group" aria-label="My degree as a commit graph">
-        <path class="line main" pathLength="1" d="M20 220H980"/>
-        <path class="future" d="M980 220H1180"/>
-        <path class="line b1" pathLength="1" d="M60 220C110 220 100 110 150 110H230C280 110 270 220 320 220"/>
-        <path class="line b2" pathLength="1" d="M260 220C310 220 300 290 350 290H410C460 290 450 220 500 220"/>
-        <path class="line b3" pathLength="1" d="M440 220C490 220 480 110 530 110H590C640 110 630 220 680 220"/>
-        <path class="line b4" pathLength="1" d="M620 220C670 220 660 290 710 290H770C820 290 810 220 860 220"/>
-        <path class="line b5" pathLength="1" d="M800 220C850 220 840 80 890 80H980"/>
-        <path class="future b5" d="M980 80H1040C1110 80 1100 220 1180 220"/>
+        <path class="line main" pathLength="1" d="M20 220H940"/>
+        <path class="future" d="M940 220H1070"/>
+        <path class="line b1" style="animation-delay:0.3s" pathLength="1" d="M60 220C115 220 100 130 150 130H190C240 130 225 220 280 220"/>
+        <path class="line b4" style="animation-delay:0.6s" pathLength="1" d="M250 220C305 220 290 290 340 290H380C430 290 415 220 470 220"/>
+        <path class="line b2" style="animation-delay:0.9s" pathLength="1" d="M440 220C495 220 480 130 530 130H570C620 130 605 220 660 220"/>
+        <path class="line b3" style="animation-delay:1.2s" pathLength="1" d="M630 220C685 220 670 290 720 290H760C810 290 795 220 850 220"/>
+        <path class="run" style="animation-delay:1.8s" pathLength="1" d="M60 220C115 220 100 130 150 130H190C240 130 225 220 280 220"/>
+        <path class="run" style="animation-delay:2.7s" pathLength="1" d="M250 220C305 220 290 290 340 290H380C430 290 415 220 470 220"/>
+        <path class="run" style="animation-delay:3.6s" pathLength="1" d="M440 220C495 220 480 130 530 130H570C620 130 605 220 660 220"/>
+        <path class="run" style="animation-delay:4.5s" pathLength="1" d="M630 220C685 220 670 290 720 290H760C810 290 795 220 850 220"/>
+        <path class="run spark" pathLength="1" d="M20 220H940"/>
         <g class="commits">
-          <circle cx="60" cy="220" r="8"/><circle cx="260" cy="220" r="8"/><circle cx="320" cy="220" r="8"/><circle cx="440" cy="220" r="8"/><circle cx="500" cy="220" r="8"/><circle cx="620" cy="220" r="8"/><circle cx="680" cy="220" r="8"/><circle cx="800" cy="220" r="8"/><circle cx="860" cy="220" r="8"/>
-          <circle cx="20" cy="220" r="11"/><circle cx="980" cy="220" r="11"/><circle class="next" cx="1180" cy="220" r="11"/>
+          <circle cx="60" cy="220" r="8"/><circle cx="250" cy="220" r="8"/><circle cx="280" cy="220" r="8"/><circle cx="440" cy="220" r="8"/><circle cx="470" cy="220" r="8"/><circle cx="630" cy="220" r="8"/><circle cx="660" cy="220" r="8"/><circle cx="850" cy="220" r="8"/><circle cx="20" cy="220" r="11"/><circle class="next" cx="1070" cy="220" r="11"/>
           <text x="9" y="258">Started my degree</text>
-          <text x="980" y="258" text-anchor="middle">Today</text>
-          <text x="1191" y="258" text-anchor="end">Graduating 2027</text>
+          <text x="880" y="290">My final year project</text>
+          <text x="1095" y="227">Graduating</text><text x="1095" y="251">2027</text>
         </g>
-        <a href="#quiz-system" class="b1"><rect x="80" y="48" width="220" height="84"/><circle cx="190" cy="110" r="13"/><text x="190" y="80" text-anchor="middle">Online Quiz System</text></a>
-        <a href="#my-weather" class="b2"><rect x="300" y="258" width="160" height="84"/><circle cx="380" cy="290" r="13"/><text x="380" y="328" text-anchor="middle">My Weather</text></a>
-        <a href="#quickscan" class="b3"><rect x="470" y="48" width="180" height="84"/><circle cx="560" cy="110" r="13"/><text x="560" y="80" text-anchor="middle">QuickScan</text></a>
-        <a href="#fire-detection" class="b4"><rect x="605" y="258" width="270" height="84"/><circle cx="740" cy="290" r="13"/><text x="740" y="328" text-anchor="middle">Fire and Smoke Detection</text></a>
-        <a href="#fireshield" class="b5"><rect x="845" y="18" width="180" height="84"/><circle cx="935" cy="80" r="13"/><text x="935" y="50" text-anchor="middle">FireShield</text></a>
+        <g class="flame" aria-hidden="true" transform="translate(940 220) scale(0.9) translate(-1050 -380)">
+          <radialGradient id="glow-w"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".6"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+          <g class="smoke"><circle style="animation-delay:-0s;--x:34px" cx="1044" cy="262" r="20"/><circle style="animation-delay:-1s;--x:-26px" cx="1058" cy="262" r="17"/><circle style="animation-delay:-2s;--x:58px" cx="1050" cy="262" r="22"/><circle style="animation-delay:-3s;--x:8px" cx="1042" cy="262" r="18"/><circle style="animation-delay:-4s;--x:44px" cx="1056" cy="262" r="21"/><circle style="animation-delay:-5s;--x:-12px" cx="1050" cy="262" r="19"/></g>
+          <circle class="glow" cx="1050" cy="335" r="105" fill="url(#glow-w)"/>
+          <path class="fire f1" fill="#f2480f" d="M1050 392C1010 392 996 362 1002 334C1006 314 1020 304 1022 282C1034 290 1038 300 1038 312C1050 292 1054 262 1044 232C1078 254 1092 286 1086 314C1092 310 1095 302 1095 294C1110 326 1106 392 1050 392Z"/>
+          <path class="fire f2" fill="#ff9320" d="M1050 392C1022 392 1012 370 1017 348C1021 332 1032 326 1034 310C1042 316 1045 324 1045 332C1054 318 1056 298 1050 278C1074 296 1082 320 1077 340C1081 338 1083 334 1084 328C1092 356 1082 392 1050 392Z"/>
+          <path class="fire f3" fill="#ffe27a" d="M1050 392C1034 392 1028 378 1032 364C1035 352 1046 346 1049 326C1064 342 1072 356 1069 370C1067 384 1062 392 1050 392Z"/>
+          <circle class="ember" style="animation-delay:-0.0s;--x:-34px" cx="1034" cy="330" r="3.5" fill="#f07a12"/><circle class="ember" style="animation-delay:-0.3s;--x:30px" cx="1064" cy="330" r="3" fill="#ff9320"/><circle class="ember" style="animation-delay:-0.6s;--x:14px" cx="1046" cy="330" r="3.5" fill="#ff7a1a"/><circle class="ember" style="animation-delay:-0.9s;--x:46px" cx="1070" cy="330" r="2.5" fill="#f07a12"/><circle class="ember" style="animation-delay:-1.2s;--x:-18px" cx="1028" cy="330" r="3" fill="#ff9320"/><circle class="ember" style="animation-delay:-1.5s;--x:-48px" cx="1056" cy="330" r="3" fill="#f2480f"/><circle class="ember" style="animation-delay:-1.8s;--x:38px" cx="1040" cy="330" r="2.5" fill="#ff9320"/>
+        </g>
+        <circle class="base" cx="940" cy="220" r="11"/>
+        <a href="#quiz-system" class="b1"><rect x="70" y="68" width="200" height="82"/><circle class="ring" style="animation-delay:0.0s" cx="170" cy="130" r="13"/><circle cx="170" cy="130" r="13"/><text x="170" y="100" text-anchor="middle">Online Quiz System</text></a>
+        <a href="#fire-detection" class="b4"><rect x="230" y="262" width="260" height="82"/><circle class="ring" style="animation-delay:0.6s" cx="360" cy="290" r="13"/><circle cx="360" cy="290" r="13"/><text x="360" y="328" text-anchor="middle">Fire and Smoke Detection</text></a>
+        <a href="#my-weather" class="b2"><rect x="475" y="68" width="150" height="82"/><circle class="ring" style="animation-delay:1.2s" cx="550" cy="130" r="13"/><circle cx="550" cy="130" r="13"/><text x="550" y="100" text-anchor="middle">My Weather</text></a>
+        <a href="#quickscan" class="b3"><rect x="665" y="262" width="150" height="82"/><circle class="ring" style="animation-delay:1.8s" cx="740" cy="290" r="13"/><circle cx="740" cy="290" r="13"/><text x="740" y="328" text-anchor="middle">QuickScan</text></a>
+        <a href="#fireshield" class="b5"><rect x="870" y="110" width="210" height="190"/><text x="880" y="262">FireShield</text></a>
       </svg>
 
-      <svg class="graph graph-tall" viewBox="0 0 340 730" role="group" aria-label="My degree as a commit graph">
-        <path class="line main" pathLength="1" d="M20 20V600"/>
-        <path class="future" d="M20 600V710"/>
-        <path class="line b1" pathLength="1" d="M20 50C20 80 80 70 80 100C80 130 20 120 20 150"/>
-        <path class="line b2" pathLength="1" d="M20 160C20 190 80 180 80 210C80 240 20 230 20 260"/>
-        <path class="line b3" pathLength="1" d="M20 270C20 300 80 290 80 320C80 350 20 340 20 370"/>
-        <path class="line b4" pathLength="1" d="M20 380C20 410 80 400 80 430C80 460 20 450 20 480"/>
-        <path class="line b5" pathLength="1" d="M20 490C20 520 80 510 80 540V600"/>
-        <path class="future b5" d="M80 600V640C80 680 20 670 20 710"/>
+      <svg class="graph graph-tall" viewBox="0 0 340 700" role="group" aria-label="My degree as a commit graph">
+        <path class="line main" pathLength="1" d="M20 20V590"/>
+        <path class="future" d="M20 590V680"/>
+        <path class="line b1" style="animation-delay:0.3s" pathLength="1" d="M20 50C20 80 80 70 80 100C80 130 20 120 20 150"/>
+        <path class="line b4" style="animation-delay:0.6s" pathLength="1" d="M20 160C20 190 80 180 80 210C80 240 20 230 20 260"/>
+        <path class="line b2" style="animation-delay:0.9s" pathLength="1" d="M20 270C20 300 80 290 80 320C80 350 20 340 20 370"/>
+        <path class="line b3" style="animation-delay:1.2s" pathLength="1" d="M20 380C20 410 80 400 80 430C80 460 20 450 20 480"/>
+        <path class="run" style="animation-delay:1.8s" pathLength="1" d="M20 50C20 80 80 70 80 100C80 130 20 120 20 150"/>
+        <path class="run" style="animation-delay:2.7s" pathLength="1" d="M20 160C20 190 80 180 80 210C80 240 20 230 20 260"/>
+        <path class="run" style="animation-delay:3.6s" pathLength="1" d="M20 270C20 300 80 290 80 320C80 350 20 340 20 370"/>
+        <path class="run" style="animation-delay:4.5s" pathLength="1" d="M20 380C20 410 80 400 80 430C80 460 20 450 20 480"/>
+        <path class="run spark" pathLength="1" d="M20 20V590"/>
         <g class="commits">
-          <circle cx="20" cy="20" r="9"/><circle cx="20" cy="155" r="6"/><circle cx="20" cy="265" r="6"/><circle cx="20" cy="375" r="6"/><circle cx="20" cy="485" r="6"/><circle cx="20" cy="600" r="9"/><circle class="next" cx="20" cy="710" r="9"/>
-          <text x="42" y="26">Started my degree</text><text x="104" y="606">Today</text><text x="42" y="716">Graduating 2027</text>
+          <circle cx="20" cy="20" r="9"/><circle cx="20" cy="155" r="6"/><circle cx="20" cy="265" r="6"/><circle cx="20" cy="375" r="6"/><circle cx="20" cy="480" r="6"/><circle class="next" cx="20" cy="680" r="9"/>
+          <text x="42" y="26">Started my degree</text><text x="62" y="608">My final year project</text><text x="42" y="686">Graduating 2027</text>
         </g>
-        <a href="#quiz-system" class="b1"><rect x="60" y="78" width="270" height="44"/><circle cx="80" cy="100" r="11"/><text x="104" y="106">Online Quiz System</text></a>
-        <a href="#my-weather" class="b2"><rect x="60" y="188" width="270" height="44"/><circle cx="80" cy="210" r="11"/><text x="104" y="216">My Weather</text></a>
-        <a href="#quickscan" class="b3"><rect x="60" y="298" width="270" height="44"/><circle cx="80" cy="320" r="11"/><text x="104" y="326">QuickScan</text></a>
-        <a href="#fire-detection" class="b4"><rect x="60" y="408" width="270" height="44"/><circle cx="80" cy="430" r="11"/><text x="104" y="436">Fire and Smoke Detection</text></a>
-        <a href="#fireshield" class="b5"><rect x="60" y="518" width="270" height="44"/><circle cx="80" cy="540" r="11"/><text x="104" y="546">FireShield</text></a>
+        <g class="flame" aria-hidden="true" transform="translate(20 590) scale(0.5) translate(-1050 -380)">
+          <radialGradient id="glow-t"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".6"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+          <g class="smoke"><circle style="animation-delay:-0s;--x:34px" cx="1044" cy="262" r="20"/><circle style="animation-delay:-1s;--x:-26px" cx="1058" cy="262" r="17"/><circle style="animation-delay:-2s;--x:58px" cx="1050" cy="262" r="22"/><circle style="animation-delay:-3s;--x:8px" cx="1042" cy="262" r="18"/><circle style="animation-delay:-4s;--x:44px" cx="1056" cy="262" r="21"/><circle style="animation-delay:-5s;--x:-12px" cx="1050" cy="262" r="19"/></g>
+          <circle class="glow" cx="1050" cy="335" r="105" fill="url(#glow-t)"/>
+          <path class="fire f1" fill="#f2480f" d="M1050 392C1010 392 996 362 1002 334C1006 314 1020 304 1022 282C1034 290 1038 300 1038 312C1050 292 1054 262 1044 232C1078 254 1092 286 1086 314C1092 310 1095 302 1095 294C1110 326 1106 392 1050 392Z"/>
+          <path class="fire f2" fill="#ff9320" d="M1050 392C1022 392 1012 370 1017 348C1021 332 1032 326 1034 310C1042 316 1045 324 1045 332C1054 318 1056 298 1050 278C1074 296 1082 320 1077 340C1081 338 1083 334 1084 328C1092 356 1082 392 1050 392Z"/>
+          <path class="fire f3" fill="#ffe27a" d="M1050 392C1034 392 1028 378 1032 364C1035 352 1046 346 1049 326C1064 342 1072 356 1069 370C1067 384 1062 392 1050 392Z"/>
+          <circle class="ember" style="animation-delay:-0.0s;--x:-34px" cx="1034" cy="330" r="3.5" fill="#f07a12"/><circle class="ember" style="animation-delay:-0.3s;--x:30px" cx="1064" cy="330" r="3" fill="#ff9320"/><circle class="ember" style="animation-delay:-0.6s;--x:14px" cx="1046" cy="330" r="3.5" fill="#ff7a1a"/><circle class="ember" style="animation-delay:-0.9s;--x:46px" cx="1070" cy="330" r="2.5" fill="#f07a12"/><circle class="ember" style="animation-delay:-1.2s;--x:-18px" cx="1028" cy="330" r="3" fill="#ff9320"/><circle class="ember" style="animation-delay:-1.5s;--x:-48px" cx="1056" cy="330" r="3" fill="#f2480f"/><circle class="ember" style="animation-delay:-1.8s;--x:38px" cx="1040" cy="330" r="2.5" fill="#ff9320"/>
+        </g>
+        <circle class="base" cx="20" cy="590" r="7"/>
+        <a href="#quiz-system" class="b1"><rect x="60" y="78" width="270" height="44"/><circle class="ring" style="animation-delay:0.0s" cx="80" cy="100" r="11"/><circle cx="80" cy="100" r="11"/><text x="104" y="106">Online Quiz System</text></a>
+        <a href="#fire-detection" class="b4"><rect x="60" y="188" width="270" height="44"/><circle class="ring" style="animation-delay:0.6s" cx="80" cy="210" r="11"/><circle cx="80" cy="210" r="11"/><text x="104" y="216">Fire and Smoke Detection</text></a>
+        <a href="#my-weather" class="b2"><rect x="60" y="298" width="270" height="44"/><circle class="ring" style="animation-delay:1.2s" cx="80" cy="320" r="11"/><circle cx="80" cy="320" r="11"/><text x="104" y="326">My Weather</text></a>
+        <a href="#quickscan" class="b3"><rect x="60" y="408" width="270" height="44"/><circle class="ring" style="animation-delay:1.8s" cx="80" cy="430" r="11"/><circle cx="80" cy="430" r="11"/><text x="104" y="436">QuickScan</text></a>
+        <a href="#fireshield" class="b5"><rect x="50" y="556" width="280" height="44"/><text x="62" y="582">FireShield</text></a>
       </svg>
     </section>
 
@@ -118,6 +143,20 @@
         </div>
       </article>
 
+      <article class="project b4" id="fire-detection">
+        <div class="text">
+          <h3>AI Based Fire and Smoke Detection</h3>
+          <p>An Android app that finds fire and smoke with the phone’s camera, warns people and shows how to leave safely.</p>
+          <p>The AI model runs on the phone. One frame isn’t enough to raise the alarm: the camera must see fire or smoke several times within a few seconds.</p>
+          <p class="built">Built with Java, Android Studio, CameraX, ONNX Runtime and Firebase</p>
+          <p><a href="/fire-and-smoke-detection.html">Read about AI Based Fire and Smoke Detection</a></p>
+        </div>
+        <div class="phones">
+          <div class="live box"><img src="/images/fire-app-detected.webp" width="600" height="1339" alt="The app marking fire in a drawn test picture, with a risk score of 64 out of 100" loading="lazy"></div>
+          <div class="live"><img src="/images/fire-app-evacuation.webp" width="600" height="1339" alt="The app showing seven evacuation steps" loading="lazy"></div>
+        </div>
+      </article>
+
       <article class="project b2" id="my-weather">
         <div class="text">
           <h3>My Weather</h3>
@@ -127,8 +166,8 @@
           <p><a href="/my-weather.html">Read about My Weather</a></p>
         </div>
         <div class="phones">
-          <img src="/images/weather-clear.webp" width="600" height="1200" alt="My Weather showing a clear sky and 17 degrees in Los Angeles" loading="lazy">
-          <img src="/images/weather-rain.webp" width="600" height="1200" alt="My Weather showing moderate rain in Islamabad with an umbrella warning" loading="lazy">
+          <div class="live sun"><img src="/images/weather-clear.webp" width="600" height="1200" alt="My Weather showing a clear sky and 17 degrees in Los Angeles" loading="lazy"></div>
+          <div class="live"><img src="/images/weather-rain.webp" width="600" height="1200" alt="My Weather showing moderate rain in Islamabad with an umbrella warning" loading="lazy"></div>
         </div>
       </article>
 
@@ -141,22 +180,8 @@
           <p><a href="/quickscan.html">Read about QuickScan</a></p>
         </div>
         <div class="phones">
-          <img src="/images/quickscan-link.webp" width="600" height="1342" alt="QuickScan warning that a scanned link looks suspicious" loading="lazy">
-          <img src="/images/quickscan-create.webp" width="600" height="1342" alt="QuickScan after creating a QR code and testing that it scans" loading="lazy">
-        </div>
-      </article>
-
-      <article class="project b4" id="fire-detection">
-        <div class="text">
-          <h3>AI Based Fire and Smoke Detection</h3>
-          <p>An Android app that finds fire and smoke with the phone’s camera, warns people and shows how to leave safely.</p>
-          <p>The AI model runs on the phone. One frame isn’t enough to raise the alarm: the camera must see fire or smoke several times within a few seconds.</p>
-          <p class="built">Built with Java, Android Studio, CameraX, ONNX Runtime and Firebase</p>
-          <p><a href="/fire-and-smoke-detection.html">Read about AI Based Fire and Smoke Detection</a></p>
-        </div>
-        <div class="phones">
-          <img src="/images/fire-app-detected.webp" width="600" height="1339" alt="The app marking fire in a drawn test picture, with a risk score of 64 out of 100" loading="lazy">
-          <img src="/images/fire-app-evacuation.webp" width="600" height="1339" alt="The app showing seven evacuation steps" loading="lazy">
+          <div class="live scan"><img src="/images/quickscan-link.webp" width="600" height="1342" alt="QuickScan warning that a scanned link looks suspicious" loading="lazy"></div>
+          <div class="live"><img src="/images/quickscan-create.webp" width="600" height="1342" alt="QuickScan after creating a QR code and testing that it scans" loading="lazy"></div>
         </div>
       </article>
     </section>
