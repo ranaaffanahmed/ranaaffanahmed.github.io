@@ -8,3 +8,5 @@ My personal website, written in plain HTML, CSS and JavaScript with no build ste
 - `quiz.js`: the small demo quiz
 
 To run it locally: `python -m http.server`, then open http://localhost:8000
+
+© 2026 Affan Ahmed. All rights reserved. Please don’t copy the text, pictures or design without asking me first.
